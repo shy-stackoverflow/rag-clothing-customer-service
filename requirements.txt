@@ -1,0 +1,51 @@
+# 基础依赖
+streamlit
+python-dotenv
+langchain
+langchain-chroma
+langchain-community
+langchain-text-splitters
+
+# 文档处理依赖
+PyPDF2
+docx2txt
+
+# 图像处理和OCR依赖
+Pillow
+pytesseract
+# 图像识别依赖
+torch
+torchvision
+opencv-python
+
+# 向量数据库
+chromadb
+
+# 嵌入模型
+dashscope
+
+# 其他
+tqdm
+dashscope
+langchain
+langchain-chroma
+langchain-community
+langchain-text-splitters
+
+# 向量数据库
+chromadb
+
+# 模型集成
+dashscope
+
+# 前端界面
+streamlit
+
+# PDF处理
+pypdf
+
+# 环境变量管理
+python-dotenv
+
+# 其他
+requests
