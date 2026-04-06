@@ -1,51 +1,38 @@
-# 基础依赖
-streamlit
-python-dotenv
-langchain
-langchain-chroma
-langchain-community
-langchain-text-splitters
+# Web
+python-dotenv>=1.0.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-jose[cryptography]>=3.3.0
+python-multipart>=0.0.9
 
-# 文档处理依赖
-PyPDF2
-docx2txt
+# LangChain / Agent
+langchain>=1.0.0
+langchain-chroma>=0.1.0
+langchain-community>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-text-splitters>=1.0.0
+pyjwt>=2.8.0
+langgraph>=0.2.0
 
-# 图像处理和OCR依赖
-Pillow
-pytesseract
-# 图像识别依赖
-torch
-torchvision
-opencv-python
+# 文档与向量库
+pypdf>=4.0.0
+docx2txt>=0.8
+chromadb>=0.4.0
+dashscope>=1.14.0
 
-# 向量数据库
-chromadb
+# 图像
+Pillow>=10.0.0
+pytesseract>=0.3.10
+opencv-python>=4.8.0
 
-# 嵌入模型
-dashscope
-
-# 其他
-tqdm
-dashscope
-langchain
-langchain-chroma
-langchain-community
-langchain-text-splitters
-
-# 向量数据库
-chromadb
-
-# 模型集成
-dashscope
-
-# 前端界面
-streamlit
-
-# PDF处理
-pypdf
-
-# 环境变量管理
-python-dotenv
+# 安全与数据
+bcrypt>=4.1.0
+cryptography>=42.0.0
+pydantic>=2.0.0
 
 # 其他
-requests
+tqdm>=4.66.0
+requests>=2.31.0
+
+# 测试
+pytest>=8.0.0

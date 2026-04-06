@@ -1,0 +1,152 @@
+[
+  {
+    "type": "human",
+    "data": {
+      "content": "你是谁",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "我是**衣智服装智能客服**，可以帮您：服装知识问答、推荐尺码与搭配、下单与退货、查询订单状态，并引导您使用本站的店铺与个人中心。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我180，140斤适合穿牛仔裤吗",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "根据您提供的身高180cm、体重140斤（约70kg），属于标准偏瘦体型，非常适合穿牛仔裤。\n\n参考《服装尺码推荐指南》中的下装尺码表：\n\n- 您的腰围大概率在 **76–80cm** 左右，臀围约 **96–100cm**，对应尺码为 **L**。\n- 若偏好修身效果，可选 **M 码**；若喜欢舒适或直筒版型，**L 码** 更合适。\n\n建议：\n- 实际测量您的腰围和臀围，以确保精准匹配；\n- 不同品牌牛仔裤版型差异较大，选购时请查看具体商品的尺码表；\n- 网购时可参考其他买家评价中关于“尺码偏大/偏小”的反馈。\n\n如有具体品牌或款式，我可进一步帮您判断。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "那好，我想买一件牛仔裤",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "**请确认购买**\n\n- 牛仔裤 × 1\n- 单价 ¥199.00，合计 **¥199.00**\n\n请在弹窗中确认，确认后将从钱包扣款。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我现在后悔了，我要退货",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "请提供一下您的订单号，这样我才能帮您办理退货。如果您不记得订单号，可以去「个人中心 → 订单」里查看。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "订单号是4",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "订单 4 当前状态：paid",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我的意思是我要退货，订单号是4",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "**请确认退货**\n\n- 订单号 4\n- 牛仔裤 × 1\n- 预计退款 **¥199.00**（退回钱包）",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  }
+]

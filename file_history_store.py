@@ -99,6 +99,40 @@ class FileChatMessageHistory(BaseChatMessageHistory):
 chat_history_store: Dict[str, FileChatMessageHistory] = {}
 
 
+def build_classifier_context(session_id: str, storage_path: str | None = None, *, max_chars: int = 2200) -> str:
+    """从文件会话中取出近期轮次（含助手回复），供意图分类与参数抽取理解指代与续问。"""
+    if storage_path is None:
+        storage_path = config.chat_history_path
+    h = get_history(session_id, storage_path)
+    msgs = h.messages[-12:]
+    if not msgs:
+        return ""
+    lines: list[str] = []
+    for m in msgs:
+        t = getattr(m, "type", None)
+        role = "用户" if t == "human" else "助手"
+        c = m.content if isinstance(m.content, str) else str(m.content)
+        c = c.strip()
+        if not c:
+            continue
+        lines.append(f"{role}：{c[:500]}")
+    text = "\n".join(lines)
+    return text[:max_chars]
+
+
+def append_turn(session_id: str, user_text: str, assistant_text: str, storage_path: str | None = None) -> None:
+    """
+    向指定会话追加一轮用户消息与助手回复（用于与 RAG 链共用同一份记忆）。
+    应在非 RunnableWithMessageHistory 路径（如订单/元信息路由）完成后调用。
+    """
+    if storage_path is None:
+        storage_path = config.chat_history_path
+    h = get_history(session_id, storage_path)
+    from langchain_core.messages import AIMessage, HumanMessage
+
+    h.add_messages([HumanMessage(content=user_text), AIMessage(content=assistant_text)])
+
+
 def get_history(session_id: str, storage_path: str = None) -> FileChatMessageHistory:
     """
     获取指定会话ID的历史会话记录函数。

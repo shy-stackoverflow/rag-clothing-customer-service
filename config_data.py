@@ -1,3 +1,5 @@
+import os
+
 md5_path = "./md5.text"
 
 # Chroma
@@ -11,7 +13,7 @@ chat_history_path = "./chat_history"
 image_storage_path = "./image_storage"
 
 # splitter
-chunk_size = 1000
+chunk_size = 500
 chunk_overlap = 100
 separators = [
     "\n\n",    # 段落分隔
@@ -29,9 +31,16 @@ separators = [
     ""         # 字符
 ]
 
-# 检索返回匹配的文档数量
-similarity_threshold = 2
+# 向量检索返回的文档条数（命名历史兼容：原 similarity_threshold 实为 top-k）
+retrieve_top_k = 4
+similarity_threshold = 2  # 已弃用，请使用 retrieve_top_k；保留以免旧代码引用报错
+
+# 合并后的检索查询最大字符数（过长会增加嵌入耗时）
+retrieval_query_max_chars = 1200
 
 # 模型配置
 embedding_model_name = "text-embedding-v4"
-chat_model_name = "qwen3-max"
+# 主模型：RAG 知识问答生成、订单 Agent（工具调用与多轮对话）。可用环境变量 CHAT_MODEL 覆盖。
+chat_model_name = os.getenv("CHAT_MODEL", "qwen3-max")
+# 轻量模型：主意图、订单子意图、参数抽取、Query 改写等仅结构化输出场景。可用 CHAT_MODEL_LIGHT 覆盖。
+chat_model_light_name = os.getenv("CHAT_MODEL_LIGHT", "qwen-turbo")

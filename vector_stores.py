@@ -16,19 +16,8 @@ class VectorStoreService(object):
 
     def get_retriever(self):
         """返回向量检索器,方便加入chain"""
-        return self.vector_store.as_retriever(search_kwargs={"k": config.similarity_threshold})
-    
-    def similarity_search(self, query: str, k: int = 3):
-        """根据查询字符串进行相似度搜索
-        
-        参数:
-            query: 查询字符串
-            k: 返回的文档数量
-            
-        返回:
-            相似度最高的k个文档
-        """
-        return self.vector_store.similarity_search(query, k=k)
+        k = getattr(config, "retrieve_top_k", None) or getattr(config, "similarity_threshold", 4)
+        return self.vector_store.as_retriever(search_kwargs={"k": int(k)})
     
     def similarity_search(self, query: str, k: int = 3):
         """根据查询字符串进行相似度搜索

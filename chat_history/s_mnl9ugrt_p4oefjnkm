@@ -1,0 +1,527 @@
+[
+  {
+    "type": "human",
+    "data": {
+      "content": "介绍一下你和这家店铺",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "我是**衣智服装智能客服**，可以帮您：服装知识问答、推荐尺码与搭配、下单与退货、查询订单状态，并引导您使用本站的店铺与个人中心。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我想买一条牛仔裤",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "有货的牛仔裤，价格199元。要几件？",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我想要下单一条牛仔裤",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "已下单成功！订单号6，商品：牛仔裤，数量1件，金额199元。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "查订单状态",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "请告诉我**订单号**；若不清楚，可在 **个人中心 → 订单** 中查看。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我要下单一条牛仔裤",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "要几件？",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "一件",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "订单已下单成功，商品：牛仔裤，数量：1件，金额 ¥199.00，订单号是7。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我要下单一件牛仔裤",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "好的，牛仔裤 199 元，有货。要几件？",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "一件",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "已下单成功！订单号：8，商品：牛仔裤，数量：1 件，金额 ¥199.00。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我要下单一条牛仔裤",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "要几件？",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "一件",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "订单已下单成功，商品：牛仔裤，数量：1件，金额 ¥199.00，订单号是 9。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我要买一件牛仔裤",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "订单金额 **¥199.00**，当前钱包 **¥6.00**，余额不足。\n[前往充值](#/profile?tab=wallet)",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我要买一件牛仔裤",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "**请确认购买**\n\n- 牛仔裤 × 1\n- 单价 ¥199.00，合计 **¥199.00**\n\n请在弹窗中确认，确认后将从钱包扣款。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我想买一条牛仔裤",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "**请确认购买**\n\n- 牛仔裤 × 1\n- 单价 ¥199.00，合计 **¥199.00**\n\n请在弹窗中确认，确认后将从钱包扣款。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我要退货",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "**请确认退货**\n\n- 订单号 9\n- 牛仔裤 × 1\n- 预计退款 **¥199.00**（退回钱包）",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我还要退货",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "无法预览退货：该订单已退货",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我之前买了一件休闲T恤，我要退货",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "请提供订单号，以便我为您办理退货。\n\n如果您不记得订单号，可以前往「个人中心 → 订单」查看。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "订单号是2",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "**请确认退货**\n\n- 订单号 2\n- 休闲T恤 × 1\n- 预计退款 **¥99.00**（退回钱包）",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我想了解一些穿搭知识",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "当然可以！以下是一些实用的穿搭知识，结合了尺码选择、颜色搭配和风格建议：\n\n---\n\n### 一、**尺码选择要点**\n- **准确测量**：胸围（胸部最丰满处）、腰围（腰部最细处）、臀围（臀部最丰满处）。\n- **尺码区间**：若测量值介于两个尺码之间，建议选**较大一码**；喜欢宽松感可大1–2码，修身则选正常或小一码。\n- **特殊体型**：\n  - 偏瘦：可选小一码或修身版型；\n  - 高个子：注意衣长和袖长；\n  - 矮个子：推荐短款或定制长度。\n\n> 参考资料中的尺码表显示，例如M码上衣适合胸围96–100cm、身高165–170cm。\n\n---\n\n### 二、**颜色搭配原则**\n- **三色法则**：全身不超过三种颜色，分为主色、辅色和点缀色。\n- **经典组合**：\n  - 黑白配：简约正式；\n  - 蓝白配：清新适合春夏；\n  - 同色系（如米白+纯白）：显高显高级（如参考资料中图片所示的“静奢风”穿搭）。\n- **季节推荐**：\n  - 春夏：浅蓝、白色、浅绿等清爽色；\n  - 秋冬：卡其、酒红、深蓝等沉稳色。\n\n---\n\n### 三、**风格参考（来自图片分析）**\n参考资料中有一套典型的**静奢风（Quiet Luxury）**穿搭：\n- **上装**：米白色Oversized衬衫/夹克（落肩、宽松、质感面料）；\n- **下装**：白色休闲裤，与上衣形成**同色系搭配**，视觉拉长身形；\n- **关键细节**：注重面料垂感、露出内搭白边、搭配金属纽扣或皮质配饰提升精致度。\n\n> 这类风格强调“少即是多”，靠剪裁和材质取胜，而非Logo或复杂设计。\n\n---\n\n如果您有具体需求（如职场穿搭、约会造型、某种单品搭配），欢迎进一步说明！\n\n【引用来源】《尺码推荐.txt》；《tmpax9914cl.jpg》",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我想买一件休闲T恤",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "**请确认购买**\n\n- 休闲T恤 × 1\n- 单价 ¥99.00，合计 **¥99.00**\n\n请在弹窗中确认，确认后将从钱包扣款。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "推荐夏天的穿搭",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "夏天穿搭推荐以**清爽、透气、视觉降温**为核心，结合参考资料中的建议，为您整理如下：\n\n---\n\n### 一、**颜色选择**\n- **推荐色系**：白色、浅蓝、浅绿、黄色、粉色  \n- **特点**：明亮轻盈，反射阳光，避免深色吸热  \n- **搭配技巧**：\n  - 主色选浅色（如白T恤+浅蓝短裤）\n  - 可用亮色（如明黄、珊瑚粉）作为点缀（帽子、鞋子、包包）\n\n> 示例：蓝白配是夏季经典组合，清新自然，适合日常或海边。\n\n---\n\n### 二、**单品推荐**\n- **上装**：宽松棉质T恤、亚麻衬衫、无袖背心  \n- **下装**：短裤、轻薄阔腿裤、棉麻半裙  \n- **鞋履**：帆布鞋、凉鞋、小白鞋  \n\n> 注意选择**透气面料**（如纯棉、亚麻、天丝），避免厚重合成纤维。\n\n---\n\n### 三、**风格参考（呼应图片分析）**\n虽然参考资料中的图片展示的是静奢风（米白Oversized衬衫+白裤），但夏季可借鉴其**同色系搭配思路**：\n- 尝试“全白”或“米白+卡其”等浅色组合，显干净又高级；\n- 利用**宽松剪裁**增强空气流通感，同时保持慵懒随性的时髦度。\n\n---\n\n### 四、**实用小贴士**\n- 肤色偏黄：优先选冷色系（如浅蓝、墨绿），避开荧光黄/橙；\n- 户外活动：可选亮色（如橙色、亮蓝）提升可见度与活力；\n- 遵循“三色原则”：全身不超过三种颜色，保持清爽不杂乱。\n\n---\n\n这样穿，既清凉又不失时尚感！需要具体单品搭配建议也可以告诉我~\n\n【引用来源】《尺码推荐.txt》；《颜色选择.txt》",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "重新生成回答",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "好的，以下是为您重新整理的**夏季穿搭推荐**，更简洁清晰：\n\n---\n\n### 🌞 夏天穿搭核心原则  \n**凉爽 + 轻盈 + 防晒 + 显精神**\n\n---\n\n### 1. **颜色推荐**\n- **主选**：白色、浅蓝、浅绿、米色、淡粉色  \n- **点缀色**：亮黄、珊瑚橙、薄荷绿（用于配饰或小面积）  \n- **避免**：全黑、深棕等吸热深色（除非搭配透气面料）\n\n> ✅ 冷色系（如浅蓝、青色）视觉降温效果最佳。\n\n---\n\n### 2. **单品搭配建议**\n| 场合       | 推荐组合 |\n|------------|--------|\n| 日常休闲   | 白色棉T + 浅蓝牛仔短裤 + 小白鞋 |\n| 职场通勤   | 浅灰亚麻衬衫 + 米色九分西裤 + 乐福鞋 |\n| 约会出游   | 淡粉色V领上衣 + 白色阔腿裤 + 草编包 |\n| 运动户外   | 亮蓝色速干T恤 + 黑色运动短裤 + 跑鞋 |\n\n---\n\n### 3. **面料优先级**\n- **首选**：纯棉、亚麻、天丝、莫代尔（吸汗透气）  \n- **慎选**：涤纶、尼龙等不透气合成面料（易闷热）\n\n---\n\n### 4. **加分细节**\n- 选择**宽松剪裁**（如Oversized T恤、阔腿裤）增强空气流通；\n- 利用**同色系搭配**（如米白+奶油白）显高显干净；\n- 戴**浅色遮阳帽**或穿**防晒衣**兼顾实用与造型。\n\n---\n\n这样穿，清爽又时髦！需要根据您的肤色或体型进一步定制，也可以告诉我~  \n\n【依据来源】《颜色选择.txt》《尺码推荐.txt》\n\n【引用来源】《颜色选择.txt》；《尺码推荐.txt》",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  }
+]

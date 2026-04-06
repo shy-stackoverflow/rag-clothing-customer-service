@@ -1,0 +1,77 @@
+[
+  {
+    "type": "human",
+    "data": {
+      "content": "休闲T恤怎么洗护",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "休闲T恤通常以棉质或棉混纺面料为主，可参考以下洗护方法：\n\n**洗涤方式：**  \n- 可机洗，建议选择轻柔模式，水温控制在30–40℃。  \n- 使用中性洗涤剂，避免含漂白成分的产品。  \n- 深色T恤首次洗涤建议单独清洗，并反面洗涤，以减少褪色。\n\n**晾晒方式：**  \n- 避免阳光直射，以防褪色和面料老化。  \n- 使用衣架晾晒时注意肩部不要变形；若T恤较厚重或宽松，也可平铺晾干。\n\n**熨烫（如需）：**  \n- 棉质T恤可使用高温（180–200℃）熨烫，但建议翻至反面进行，避免正面图案或印花受损。\n\n**储存建议：**  \n- 清洗干净并完全晾干后再收纳，防止发霉。  \n- 可折叠存放于干燥通风处，避免长期悬挂导致肩部拉伸变形。\n\n以上方法有助于保持T恤版型、颜色及穿着舒适度，延长使用寿命。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "我180，140斤适合穿吗",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "根据您提供的身高180cm、体重140斤（即70kg），属于标准偏瘦体型。结合参考资料中的**上衣尺码对照表**：\n\n- **XXL**：胸围 108–112cm，适合身高 180–185cm  \n- **XL**：胸围 104–108cm，适合身高 175–180cm\n\n一般情况下，身高180cm、体重70kg的男性胸围大约在96–104cm之间，更可能落在**L码（胸围100–104cm）或XL码（104–108cm）**范围内。\n\n**建议如下：**  \n- 如果您喜欢**合身或修身**效果，可选 **L 码**；  \n- 如果偏好**宽松舒适**，或肩宽较宽，可选 **XL 码**；  \n- 若实际测量胸围接近或超过104cm，则推荐 **XL**。\n\n最终，请以实际测量的**胸围数据**为准，并参考具体品牌的尺码表，因为不同品牌可能存在版型差异。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "牛仔裤啊",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "关于牛仔裤的穿着是否合适，需结合您的身材数据（身高180cm、体重140斤，属标准偏瘦体型）以及牛仔裤的具体版型来判断。\n\n根据参考资料中的建议：\n- **腿型修长者**：适合大多数裤型，如直筒、修身、小脚等；\n- **矮个子**：建议选择短款或定制长度——但您身高180cm，属于理想裤装身高，无需担心长度问题。\n\n对于180/70kg的体型，通常腿长比例良好，穿牛仔裤很有优势。建议：\n- 若喜欢**利落干练**风格，可选**修身直筒**或**微喇**版型；\n- 若偏好**休闲宽松**感，可考虑**标准直筒**或**阔腿**款式；\n- 注意腰围和臀围合身，避免胯部过松或大腿过紧。\n\n网购时请务必查看商品详情页的**尺码表**，并参考其他买家评价。若尺码不合适，支持7天无理由退换货，也可联系客服协助换货。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  }
+]

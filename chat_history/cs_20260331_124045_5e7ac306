@@ -1,0 +1,27 @@
+[
+  {
+    "type": "human",
+    "data": {
+      "content": "我一米八，140斤穿什么衣服",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "根据您提供的身高180cm、体重约70kg（140斤）的信息，结合《服装尺码推荐指南》中的上衣尺码对照表：\n\n- 身高180cm对应推荐尺码为 **XL（胸围104–108cm）** 或 **XXL（胸围108–112cm）**。\n- 140斤属于偏瘦或标准体型（BMI ≈ 21.6），建议优先考虑 **XL 码**；若您偏好宽松风格，也可选 **XXL**。\n\n此外，指南中提到：\n- 若测量值处于两个尺码之间，建议选较大尺码；\n- 偏瘦体型可选择正常尺码或修身版型；\n- 不同品牌可能存在差异，建议参考具体商品的尺码表。\n\n因此，推荐您选择 **XL 码上衣**，并注意查看所购品牌的详细尺码数据以确保合身。",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  }
+]
